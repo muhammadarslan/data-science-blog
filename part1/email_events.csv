@@ -1,0 +1,11 @@
+user_id,category,clicked,purchased
+101,Electronics,1,1
+102,Books,1,0
+103,Home,0,0
+104,Beauty,1,1
+105,Electronics,1,0
+106,Outdoors,0,0
+107,Books,1,1
+108,Home,1,0
+109,Toys,0,0
+110,Beauty,1,1
